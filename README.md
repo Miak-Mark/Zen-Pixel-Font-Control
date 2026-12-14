@@ -14,6 +14,14 @@
 >
 > **Locally validated (v1.0.0):** installation, the six dropdown controls and font resizing were confirmed by a tester on Debian 13 / KDE Plasma. This is an unofficial local distribution, not an official marketplace release. Compatibility with other environments remains unverified.
 
+## 🖼️ Preview
+
+![Zen Pixel Font Control v1.0.0 — font size settings in Zen Mods](assets/zen-mod-demo.png)
+
+*Actual configuration dialog on Debian 13 / KDE Plasma, cropped to show only the mod. The interface uses the Pixel Code font (optional).*
+
+---
+
 ## 📖 Contents
 
 [Overview](#overview) · [Features](#features) · [Requirements](#requirements) · [Installation](#installation) · [Customization](#customization) · [Fallback](#fallback) · [Uninstallation](#uninstallation) · [Troubleshooting](#troubleshooting) · [Project structure](#project-structure) · [Validation](#validation) · [Credits and references](#credits-and-references)

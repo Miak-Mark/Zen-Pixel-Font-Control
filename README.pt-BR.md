@@ -14,6 +14,14 @@
 >
 > **Versão 1.0.0 validada localmente:** instalação, controles de tamanho e redução das fontes confirmados por um usuário no Debian 13 / KDE Plasma. Projeto não oficial, ainda não publicado no catálogo. A compatibilidade com outros ambientes permanece não verificada.
 
+## 🖼️ Demonstração
+
+![Zen Pixel Font Control v1.0.0 — configurações de tamanho das fontes no Zen Mods](assets/zen-mod-demo.png)
+
+*Janela real de configuração no Debian 13 / KDE Plasma, recortada para mostrar apenas o mod. A interface utiliza a fonte Pixel Code (opcional).*
+
+---
+
 ## 📖 Visão geral
 
 O Zen Pixel Font Control permite ajustar o tamanho das fontes da interface sem interferir na tipografia dos sites. É especialmente útil para fontes pixeladas e monoespaçadas, cujas proporções visuais diferem de fontes convencionais.
