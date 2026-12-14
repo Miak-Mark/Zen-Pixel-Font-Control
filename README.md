@@ -1,18 +1,18 @@
 # 👾 Zen Pixel Font Control
 
-**Fine-grained typography for Zen Browser.**
+**Fine-Grained Typography for Zen Browser**
 
 *Make the browser interface fit your font — not the other way around.*
 
-![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-8b92c8) ![Locally validated](https://img.shields.io/badge/status-locally%20validated-4c9a83) ![Linux](https://img.shields.io/badge/target-Linux-4c9a83)
+![Version | 1.0.0](https://img.shields.io/badge/Version-1.0.0-8b92c8) ![Status | Locally Validated](https://img.shields.io/badge/Status-Locally%20Validated-4c9a83) ![Target | Linux](https://img.shields.io/badge/Target-Linux-4c9a83)
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
 ---
 
-> **Standalone by design.** Zen Pixel Font Control does **not** require Customize Font Size, any other Zen Mod, or the Pixel Code font. If you already have Customize Font Size installed, disable or remove it to prevent conflicting CSS rules. If you do not have it, skip that step entirely.
+> **Standalone by Design.** Zen Pixel Font Control does **not** require Customize Font Size, any other Zen Mod, or the Pixel Code font. If you already have Customize Font Size installed, disable or remove it to prevent conflicting CSS rules. If you do not have it, skip that step entirely.
 >
-> **Locally validated (v1.0.0):** installation, the six dropdown controls and font resizing were confirmed by a tester on Debian 13 / KDE Plasma. This is an unofficial local distribution, not an official marketplace release. Compatibility with other environments remains unverified.
+> **Locally Validated (v1.0.0):** installation, the six dropdown controls and font resizing were confirmed by a tester on Debian 13 / KDE Plasma. This is an unofficial local distribution, not an official marketplace release. Compatibility with other environments remains unverified.
 
 ## 🖼️ Preview
 
@@ -24,7 +24,7 @@
 
 ## 📖 Contents
 
-[Overview](#overview) · [Features](#features) · [Requirements](#requirements) · [Installation](#installation) · [Customization](#customization) · [Fallback](#fallback) · [Uninstallation](#uninstallation) · [Troubleshooting](#troubleshooting) · [Project structure](#project-structure) · [Validation](#validation) · [Credits and references](#credits-and-references)
+[Overview](#overview) · [Features](#features) · [Requirements](#requirements) · [Installation](#installation) · [Customization](#customization) · [Fallback](#fallback) · [Uninstallation](#uninstallation) · [Troubleshooting](#troubleshooting) · [Project Structure](#project-structure) · [Validation](#validation) · [Credits and References](#credits-and-references)
 
 ---
 
@@ -36,20 +36,20 @@ The package combines a local Zen Mod for the main browser interface with a separ
 
 ## Features
 
-| Interface area | Default | Adjustment |
+| Interface Area | Default | Adjustment |
 | --- | ---: | --- |
-| Tab titles | 11 px | Mod preferences |
-| Workspace title | 11 px | Mod preferences |
-| Find in page | 11 px | Mod preferences |
-| Workspace footer | 11 px | Mod preferences |
-| Menus and panels | 11 px | Mod preferences |
-| Address bar and suggestions | 11 px | Mod preferences |
-| Internal page text | 11 px | Separate CSS |
-| Internal page headings | 15 px | Separate CSS |
+| Tab Titles | 11 px | Mod Preferences |
+| Workspace Title | 11 px | Mod Preferences |
+| Find in Page | 11 px | Mod Preferences |
+| Workspace Footer | 11 px | Mod Preferences |
+| Menus and Panels | 11 px | Mod Preferences |
+| Address Bar and Suggestions | 11 px | Mod Preferences |
+| Internal Page Text | 11 px | Separate CSS |
+| Internal Page Headings | 15 px | Separate CSS |
 
 The six mod controls offer **8, 9, 10, 11, 12, 13, 14 and 16 px**. The internal stylesheet targets `about:preferences`, `about:config` and `about:addons` only.
 
-**What stays untouched:** ordinary websites (including ChatGPT), browser zoom, proportional web font settings, system fonts, KDE settings, DPI and existing unrelated CSS rules. The package adjusts font sizes, not font families, colors, or the physical dimensions of SVG icons.
+**What Stays Untouched:** ordinary websites (including ChatGPT), browser zoom, proportional web font settings, system fonts, KDE settings, DPI and existing unrelated CSS rules. The package adjusts font sizes, not font families, colors, or the physical dimensions of SVG icons.
 
 ## Requirements
 
@@ -73,11 +73,11 @@ Open `about:config`, search for the following preference, record its original va
 toolkit.legacyUserProfileCustomizations.stylesheets
 ```
 
-### 2. Find your profile
+### 2. Find Your Profile
 
 Open `about:support`. Under Application Basics, choose **Open Folder** next to Profile Folder. Copy the absolute path to the folder containing `prefs.js`.
 
-### 3. Extract the package and close Zen
+### 3. Extract the Package and Close Zen
 
 Extract the distribution archive (or the repository ZIP), then open a terminal in the directory containing `manage.py`. **Close all Zen windows and instances** before proceeding. Keep these instructions available outside Zen.
 
@@ -87,7 +87,7 @@ Set the profile path, replacing the example with your actual path:
 PROFILE='/absolute/path/to/your/profile'
 ```
 
-### 4. Preview the installation
+### 4. Preview the Installation
 
 ```bash
 python3 manage.py install "$PROFILE"
@@ -95,7 +95,7 @@ python3 manage.py install "$PROFILE"
 
 This is a dry run; it writes nothing. Verify that the reported profile and action are correct.
 
-### 5. Apply the installation
+### 5. Apply the Installation
 
 ```bash
 python3 manage.py install "$PROFILE" --apply
@@ -103,7 +103,7 @@ python3 manage.py install "$PROFILE" --apply
 
 The installer creates a `zpf-backup-*` folder inside the profile, registers the local mod, and adds a delimited block to `userContent.css`. It preserves unrelated mod entries and CSS rules and does not write directly to `prefs.js`. Writes are atomic per file, not across the entire operation; if an error occurs, inspect the backup before continuing.
 
-### 6. Enable and verify
+### 6. Enable and Verify
 
 Reopen Zen, find **Zen Pixel Font Control** in Zen Mods, then toggle it off and on once if needed to regenerate the browser's mod stylesheet. Check tab titles, menus and internal settings pages. If the local mod is absent or ineffective, see the [fallback mode](#fallback).
 
@@ -111,22 +111,22 @@ Reopen Zen, find **Zen Pixel Font Control** in Zen Mods, then toggle it off and 
 
 ## Customization
 
-### Main browser interface
+### Main Browser Interface
 
 Use the six dropdowns in the local mod, or search for existing preferences in `about:config`:
 
 | Preference | Area |
 | --- | --- |
-| `mod.zenpixel.size.tabs` | Tab titles |
-| `mod.zenpixel.size.workspace` | Workspace title |
-| `mod.zenpixel.size.find` | Find in page |
-| `mod.zenpixel.size.footer` | Workspace footer |
-| `mod.zenpixel.size.menus` | Menus and panels |
-| `mod.zenpixel.size.address` | Address bar |
+| `mod.zenpixel.size.tabs` | Tab Titles |
+| `mod.zenpixel.size.workspace` | Workspace Title |
+| `mod.zenpixel.size.find` | Find in Page |
+| `mod.zenpixel.size.footer` | Workspace Footer |
+| `mod.zenpixel.size.menus` | Menus and Panels |
+| `mod.zenpixel.size.address` | Address Bar |
 
 Choose one of the supported values, such as `10px`. Reopen Zen or toggle the mod if needed. If the preferences are missing, do not create them blindly; use the fallback instead.
 
-### Internal pages
+### Internal Pages
 
 The mod's preferences do not automatically propagate to separate internal documents. Edit the two variables in the **Zen Pixel Font Control managed block** of `<profile>/chrome/userContent.css`, or edit `internal-pages.css` before installation:
 
@@ -169,7 +169,7 @@ If an operation fails, close Zen and inspect the indicated backup before restori
 
 ## Troubleshooting
 
-| Symptom | What to check |
+| Symptom | What to Check |
 | --- | --- |
 | Installer reports an invalid profile | Choose the folder containing `prefs.js` via `about:support`. |
 | Installer reports Zen is running | Close all browser instances. |
@@ -178,7 +178,7 @@ If an operation fails, close Zen and inspect the indicated backup before restori
 | Settings page remains large | Check the stylesheet preference and the managed `userContent.css` block. |
 | Some labels or icons remain unchanged | Some selectors, native controls and shadow DOM may vary by Zen version; SVG dimensions are outside the scope. |
 
-## Project structure
+## Project Structure
 
 ```text
 .
@@ -199,28 +199,28 @@ If an operation fails, close Zen and inspect the indicated backup before restori
 
 ## Validation
 
-### Development checks
+### Development Checks
 
 The following results were recorded during development of v1.0.0:
 
-| Check | Recorded result |
+| Check | Recorded Result |
 | --- | --- |
-| Python installer syntax | Passed |
-| JSON preferences | Six controls, eight sizes each; valid defaults and matching CSS rules |
-| CSS structure | Rules and declarations checked with tinycss2 |
-| Mock profile, non-root user | Dry run, installation, fallback, reinstallation and removal passed |
-| Preservation of existing configuration | Unrelated CSS and mod entries preserved in the test |
-| Backup creation | Backups created for all four applied operations |
+| Python Installer Syntax | Passed |
+| JSON Preferences | Six controls, eight sizes each; valid defaults and matching CSS rules |
+| CSS Structure | Rules and declarations checked with tinycss2 |
+| Mock Profile, Non-Root User | Dry run, installation, fallback, reinstallation and removal passed |
+| Preservation of Existing Configuration | Unrelated CSS and mod entries preserved in the test |
+| Backup Creation | Backups created for all four applied operations |
 
 These are development test results, not an independent certification of browser compatibility.
 
-### Real-browser testing
+### Real-Browser Testing
 
-**Real-browser validation — 2026-12-13 (local date):** a tester on Debian 13 / KDE Plasma confirmed successful installation, recognition in Zen Mods, reduced internal-page text, and fully functional size adjustments after testing and restarting Zen. This is a user-reported result supported by the cropped configuration screenshot in the preview above; the exact browser version and per-control measurements were not recorded.
+**Real-Browser Validation — 2026-12-13 (local date):** a tester on Debian 13 / KDE Plasma confirmed successful installation, recognition in Zen Mods, reduced internal-page text, and fully functional size adjustments after testing and restarting Zen. This is a user-reported result supported by the cropped configuration screenshot in the preview above; the exact browser version and per-control measurements were not recorded.
 
-**Remaining scope:** cross-version and cross-platform compatibility, independent replication, and marketplace-only installation. The separate internal-page CSS still requires local installation. Static CSS checks do not establish universal Gecko selector or media-query compatibility. Report the Zen version, OS and installation mode when describing a problem; avoid posting private profile files or personal screenshots.
+**Remaining Scope:** cross-version and cross-platform compatibility, independent replication, and marketplace-only installation. The separate internal-page CSS still requires local installation. Static CSS checks do not establish universal Gecko selector or media-query compatibility. Report the Zen version, OS and installation mode when describing a problem; avoid posting private profile files or personal screenshots.
 
-## Credits and references
+## Credits and References
 
 Inspired by [Customize Font Size](https://github.com/joadr/zen-customize-fonts-size) by **joadr**. This independent implementation uses its own CSS, local registration and preference namespace. The original mod had repeated labels, a mismatched footer variable (`--cfs-icon-size-footer` vs. `--cfs-font-size-footer`), and no rules for the internal settings page. The reason its original text inputs could not be edited was not reproduced.
 

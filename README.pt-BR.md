@@ -1,18 +1,18 @@
 # 👾 Zen Pixel Font Control
 
-**Controle granular da tipografia do Zen Browser.**
+**Controle Granular da Tipografia do Zen Browser**
 
 *Faça a interface se adaptar à sua fonte — e não o contrário.*
 
-![Versão 1.0.0](https://img.shields.io/badge/versão-1.0.0-8b92c8) ![Validado localmente](https://img.shields.io/badge/status-validado%20localmente-4c9a83) ![Linux](https://img.shields.io/badge/alvo-Linux-4c9a83)
+![Versão | 1.0.0](https://img.shields.io/badge/Vers%C3%A3o-1.0.0-8b92c8) ![Status | Validado Localmente](https://img.shields.io/badge/Status-Validado%20Localmente-4c9a83) ![Alvo | Linux](https://img.shields.io/badge/Alvo-Linux-4c9a83)
 
 [English](README.md) · **Português (Brasil)**
 
 ---
 
-> **Totalmente independente.** Não precisa do Customize Font Size, de outros Zen Mods ou da fonte Pixel Code. Se o mod original estiver instalado, desative-o ou remova-o apenas para evitar conflitos de CSS. Se não estiver instalado, ignore essa etapa.
+> **Totalmente Independente.** Não precisa do Customize Font Size, de outros Zen Mods ou da fonte Pixel Code. Se o mod original estiver instalado, desative-o ou remova-o apenas para evitar conflitos de CSS. Se não estiver instalado, ignore essa etapa.
 >
-> **Versão 1.0.0 validada localmente:** instalação, controles de tamanho e redução das fontes confirmados por um usuário no Debian 13 / KDE Plasma. Projeto não oficial, ainda não publicado no catálogo. A compatibilidade com outros ambientes permanece não verificada.
+> **Versão 1.0.0 Validada Localmente:** instalação, controles de tamanho e redução das fontes confirmados por um usuário no Debian 13 / KDE Plasma. Projeto não oficial, ainda não publicado no catálogo. A compatibilidade com outros ambientes permanece não verificada.
 
 ## 🖼️ Demonstração
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 📖 Visão geral
+## 📖 Visão Geral
 
 O Zen Pixel Font Control permite ajustar o tamanho das fontes da interface sem interferir na tipografia dos sites. É especialmente útil para fontes pixeladas e monoespaçadas, cujas proporções visuais diferem de fontes convencionais.
 
@@ -31,15 +31,15 @@ O pacote combina um mod local com um CSS separado para páginas internas. També
 | Área | Padrão | Ajuste |
 | --- | ---: | --- |
 | Abas | 11 px | Mod |
-| Espaços de trabalho | 11 px | Mod |
-| Pesquisa na página | 11 px | Mod |
-| Rodapé dos espaços | 11 px | Mod |
-| Menus e painéis | 11 px | Mod |
-| Barra de endereços | 11 px | Mod |
-| Texto das páginas internas | 11 px | CSS separado |
-| Títulos das páginas internas | 15 px | CSS separado |
+| Espaços de Trabalho | 11 px | Mod |
+| Pesquisa na Página | 11 px | Mod |
+| Rodapé dos Espaços | 11 px | Mod |
+| Menus e Painéis | 11 px | Mod |
+| Barra de Endereços | 11 px | Mod |
+| Texto das Páginas Internas | 11 px | CSS Separado |
+| Títulos das Páginas Internas | 15 px | CSS Separado |
 
-**Tamanhos disponíveis no mod:** 8, 9, 10, 11, 12, 13, 14 e 16 px.
+**Tamanhos Disponíveis no Mod:** 8, 9, 10, 11, 12, 13, 14 e 16 px.
 
 ## Requisitos
 
@@ -51,7 +51,7 @@ Não inclui fontes nem executáveis do navegador. Não usa rede durante a instal
 
 ---
 
-## Instalação recomendada — mod local + CSS para páginas internas
+## Instalação Recomendada — Mod Local + CSS para Páginas Internas
 
 1. **Somente se o Customize Font Size estiver instalado:** desative-o ou remova-o no Zen Mods para evitar conflitos. Caso contrário, ignore esta etapa. O instalador não depende dele e recusa a instalação se detectar o original ativo. Os valores antigos `cfs.*` não são modificados pelo instalador.
 2. Abra `about:config`, pesquise `toolkit.legacyUserProfileCustomizations.stylesheets`, anote seu valor original e, se for `false`, altere para `true`. Necessário para o CSS das páginas internas. Não altere DPI, zoom ou as fontes dos sites.
@@ -79,7 +79,7 @@ Não inclui fontes nem executáveis do navegador. Não usa rede durante a instal
 8. Reabra o Zen. Em Zen Mods, encontre **Zen Pixel Font Control**. Desative e reative o novo mod uma vez para forçar a reconstrução do `zen-themes.css` (o Zen nem sempre regenera esse arquivo apenas ao reiniciar). Não edite o CSS gerado manualmente. Se o mod estiver ausente, use o modo alternativo abaixo.
 9. No novo mod, selecione os tamanhos nos menus suspensos (8–16 px). Valores iniciais: 11 px em seis grupos. Opções: 8, 9, 10, 11, 12, 13, 14 e 16 px. Se o painel não permitir alteração, use `about:config` e procure `mod.zenpixel.size.`: altere somente as preferências existentes como texto, por exemplo `10px` (escolha um dos valores oferecidos). Reabra ou desative/reative o mod se necessário. Não crie as propriedades caso o mod nem tenha carregado; use o modo alternativo.
 
-## O que é controlado
+## O que É Controlado
 
 - `tabs`, `workspace`, `find`, `footer`, `menus`, `address`: controles separados no mod, 11 px inicialmente. O código usa consultas `-moz-pref` e uma alternativa baseada no atributo DOM de preferências do Zen. Há valores CSS de reserva, inclusive sem o sistema de preferências.
 - `userContent.css`: apenas `about:preferences`, `about:config` e `about:addons`. 11 px para texto, 15 px para títulos. Ajuste as variáveis `--zpf-internal-size` e `--zpf-internal-heading` no bloco instalado em `<perfil>/chrome/userContent.css` (ou no arquivo `internal-pages.css` antes de instalar). Exemplo: 10px e 14px. A reinstalação substitui o bloco gerenciado; guarde seus valores personalizados. Reabra a página ou reinicie o Zen. O mod não transfere as preferências da janela principal a esses documentos; portanto, esse ajuste é manual.
@@ -88,7 +88,7 @@ Não inclui fontes nem executáveis do navegador. Não usa rede durante a instal
 
 ---
 
-## Modo alternativo (sem depender do sistema de Zen Mods)
+## Modo Alternativo (sem Depender do Sistema de Zen Mods)
 
 Se o mod não aparecer ou não aplicar as regras mesmo após alterná-lo, use o mesmo pacote com o Zen fechado e o original ausente ou desativado:
 
@@ -112,44 +112,44 @@ Isso remove apenas a entrada local e os blocos delimitados do pacote, guarda os 
 
 ---
 
-## Origem e diagnóstico
+## Origem e Diagnóstico
 
 O original tem quatro seletores, três rótulos repetidos e usa `--cfs-icon-size-footer` no CSS para a preferência `cfs.font.size.footer` (a variável correspondente seria `--cfs-font-size-footer`). Não cobre as páginas internas. A implementação local usa nomes próprios, seletores mais específicos e preferências dropdown, evitando conflito com o original. Não foi possível reproduzir o motivo exato de os campos de texto do original não serem editáveis.
 
 **Créditos:** joadr, autor do Customize Font Size. Desenvolvimento e documentação com auxílio do ChatGPT. Não há vínculo oficial com Zen Browser, Mozilla ou o autor original. Consulte `LICENSE.txt` para o aviso MIT do catálogo e o crédito original; o repositório individual inspecionado não apresentava licença separada. Os quatro seletores de origem foram conferidos na versão do catálogo oficial, distribuída sob MIT; o repositório individual não é utilizado como fonte separada de licença.
 
-### Fontes consultadas
+### Fontes Consultadas
 - Original: https://github.com/joadr/zen-customize-fonts-size
-- Código do catálogo: https://github.com/zen-browser/theme-store/tree/main/themes/d23733fa-983e-4680-8869-bf5b292d4fe6
-- Licença do catálogo: https://github.com/zen-browser/theme-store/blob/main/LICENSE (MIT; aviso incluído)
-- Preferências oficiais: https://docs.zen-browser.app/themes-store/themes-marketplace-preferences
-- Edição local oficial: https://docs.zen-browser.app/guides/live-editing
+- Código do Catálogo: https://github.com/zen-browser/theme-store/tree/main/themes/d23733fa-983e-4680-8869-bf5b292d4fe6
+- Licença do Catálogo: https://github.com/zen-browser/theme-store/blob/main/LICENSE (MIT; aviso incluído)
+- Preferências Oficiais: https://docs.zen-browser.app/themes-store/themes-marketplace-preferences
+- Edição Local Oficial: https://docs.zen-browser.app/guides/live-editing
 - Carregador: https://github.com/zen-browser/desktop/blob/dev/src/zen/mods/ZenMods.mjs
-- Instalação de mod local: https://github.com/zen-browser/desktop/discussions/14169
-- Tutorial comunitário: https://www.reddit.com/r/zen_browser/comments/1m1noft/guide_create_a_local_mod_to_customize_your/
+- Instalação de Mod Local: https://github.com/zen-browser/desktop/discussions/14169
+- Tutorial Comunitário: https://www.reddit.com/r/zen_browser/comments/1m1noft/guide_create_a_local_mod_to_customize_your/
 - Tipografia Firefox: https://source.firefox.dev/docs/browser/components/storybook/docs/README.typography.stories.html
 - Personalização Firefox: https://support.mozilla.org/en-US/kb/firefox-advanced-customization-and-configuration
 
-## Validação e limites
+## Validação e Limites
 
-### Testes de desenvolvimento
+### Testes de Desenvolvimento
 
 Resultados registrados durante o desenvolvimento da v1.0.0:
 
-| Verificação | Resultado registrado |
+| Verificação | Resultado Registrado |
 | --- | --- |
-| Sintaxe do instalador Python | Aprovada |
+| Sintaxe do Instalador Python | Aprovada |
 | Preferências JSON | Seis controles, oito tamanhos cada; valores padrão válidos e regras CSS correspondentes |
 | Estrutura do CSS | Regras e declarações verificadas com tinycss2 |
-| Perfil fictício, usuário sem privilégios administrativos | Simulação, instalação, modo alternativo, reinstalação e desinstalação aprovados |
-| Preservação das configurações existentes | Regras CSS e entradas de outros mods preservadas no teste |
-| Criação de backups | Backups criados nas quatro operações efetivas |
+| Perfil Fictício, Usuário sem Privilégios Administrativos | Simulação, instalação, modo alternativo, reinstalação e desinstalação aprovados |
+| Preservação das Configurações Existentes | Regras CSS e entradas de outros mods preservadas no teste |
+| Criação de Backups | Backups criados nas quatro operações efetivas |
 
 Esses são resultados de testes de desenvolvimento, não uma certificação independente de compatibilidade.
 
-### Teste em navegador real
+### Teste em Navegador Real
 
-**Validação em navegador real — 13/12/2026 (data local):** um usuário no Debian 13 / KDE Plasma confirmou instalação, reconhecimento no Zen Mods, diminuição do texto das páginas internas e funcionamento dos ajustes de tamanho após testar e reiniciar o Zen. O resultado foi relatado pelo usuário e ilustrado pela captura recortada na seção Demonstração; a versão exata do navegador e medições individuais não foram registradas.
+**Validação em Navegador Real — 13/12/2026 (data local):** um usuário no Debian 13 / KDE Plasma confirmou instalação, reconhecimento no Zen Mods, diminuição do texto das páginas internas e funcionamento dos ajustes de tamanho após testar e reiniciar o Zen. O resultado foi relatado pelo usuário e ilustrado pela captura recortada na seção Demonstração; a versão exata do navegador e medições individuais não foram registradas.
 
 **Limites:** ainda não foram validados outros sistemas, versões do Zen, reprodução independente ou instalação exclusivamente pelo catálogo. O CSS separado de páginas internas continua exigindo instalação local. O modo alternativo reduz a dependência do carregador de mods.
 
