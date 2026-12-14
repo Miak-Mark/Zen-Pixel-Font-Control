@@ -1,0 +1,137 @@
+/* Zen Pixel Font Control 1.0.0 — local, unofficial.
+ * Inspired by Customize Font Size (joadr), Zen Mods registry.
+ * Defaults also work without the Zen preference bridge (userChrome mode).
+ * Only browser chrome; no rules for ordinary websites.
+ */
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  :root {
+    --zpf-tabs: 11px;
+    --zpf-workspace: 11px;
+    --zpf-find: 11px;
+    --zpf-footer: 11px;
+    --zpf-menus: 11px;
+    --zpf-address: 11px;
+  }
+  /* Direct selectors avoid relying only on inherited tab strip sizing. */
+  #main-window { font-size: var(--zpf-menus, 11px) !important; }
+  #tabbrowser-tabs, #tabbrowser-tabs .tab-label,
+  #tabbrowser-tabs .tab-text, #tabbrowser-tabs .tab-secondary-label {
+    font-size: var(--zpf-tabs, 11px) !important;
+  }
+  #zen-current-workspace-indicator-name {
+    font-size: var(--zpf-workspace, 11px) !important;
+  }
+  .findbar-container, .findbar-container input, .findbar-container label,
+  .findbar-container button, .findbar-textbox {
+    font-size: var(--zpf-find, 11px) !important;
+  }
+  .zen-workspace-icon {
+    font-size: var(--zpf-footer, 11px) !important;
+  }
+  menupopup, menu, menuitem, menulist, toolbarbutton, tooltip,
+  panelview, .panel-subview-body, .subviewbutton, .toolbarbutton-text,
+  .menu-text, .menu-iconic-text, .panel-header, #PersonalToolbar,
+  #sidebar-header {
+    font-size: var(--zpf-menus, 11px) !important;
+  }
+  #urlbar, #urlbar-input, #searchbar, .urlbarView,
+  .urlbarView-title, .urlbarView-url, .urlbarView-action {
+    font-size: var(--zpf-address, 11px) !important;
+  }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "8px")) { :root { --zpf-tabs: 8px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="8px"]) { --zpf-tabs: 8px; }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "9px")) { :root { --zpf-tabs: 9px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="9px"]) { --zpf-tabs: 9px; }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "10px")) { :root { --zpf-tabs: 10px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="10px"]) { --zpf-tabs: 10px; }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "11px")) { :root { --zpf-tabs: 11px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="11px"]) { --zpf-tabs: 11px; }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "12px")) { :root { --zpf-tabs: 12px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="12px"]) { --zpf-tabs: 12px; }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "13px")) { :root { --zpf-tabs: 13px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="13px"]) { --zpf-tabs: 13px; }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "14px")) { :root { --zpf-tabs: 14px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="14px"]) { --zpf-tabs: 14px; }
+  @media (-moz-pref("mod.zenpixel.size.tabs", "16px")) { :root { --zpf-tabs: 16px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-tabs="16px"]) { --zpf-tabs: 16px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "8px")) { :root { --zpf-workspace: 8px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="8px"]) { --zpf-workspace: 8px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "9px")) { :root { --zpf-workspace: 9px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="9px"]) { --zpf-workspace: 9px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "10px")) { :root { --zpf-workspace: 10px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="10px"]) { --zpf-workspace: 10px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "11px")) { :root { --zpf-workspace: 11px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="11px"]) { --zpf-workspace: 11px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "12px")) { :root { --zpf-workspace: 12px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="12px"]) { --zpf-workspace: 12px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "13px")) { :root { --zpf-workspace: 13px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="13px"]) { --zpf-workspace: 13px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "14px")) { :root { --zpf-workspace: 14px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="14px"]) { --zpf-workspace: 14px; }
+  @media (-moz-pref("mod.zenpixel.size.workspace", "16px")) { :root { --zpf-workspace: 16px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-workspace="16px"]) { --zpf-workspace: 16px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "8px")) { :root { --zpf-find: 8px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="8px"]) { --zpf-find: 8px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "9px")) { :root { --zpf-find: 9px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="9px"]) { --zpf-find: 9px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "10px")) { :root { --zpf-find: 10px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="10px"]) { --zpf-find: 10px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "11px")) { :root { --zpf-find: 11px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="11px"]) { --zpf-find: 11px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "12px")) { :root { --zpf-find: 12px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="12px"]) { --zpf-find: 12px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "13px")) { :root { --zpf-find: 13px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="13px"]) { --zpf-find: 13px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "14px")) { :root { --zpf-find: 14px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="14px"]) { --zpf-find: 14px; }
+  @media (-moz-pref("mod.zenpixel.size.find", "16px")) { :root { --zpf-find: 16px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-find="16px"]) { --zpf-find: 16px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "8px")) { :root { --zpf-footer: 8px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="8px"]) { --zpf-footer: 8px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "9px")) { :root { --zpf-footer: 9px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="9px"]) { --zpf-footer: 9px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "10px")) { :root { --zpf-footer: 10px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="10px"]) { --zpf-footer: 10px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "11px")) { :root { --zpf-footer: 11px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="11px"]) { --zpf-footer: 11px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "12px")) { :root { --zpf-footer: 12px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="12px"]) { --zpf-footer: 12px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "13px")) { :root { --zpf-footer: 13px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="13px"]) { --zpf-footer: 13px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "14px")) { :root { --zpf-footer: 14px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="14px"]) { --zpf-footer: 14px; }
+  @media (-moz-pref("mod.zenpixel.size.footer", "16px")) { :root { --zpf-footer: 16px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-footer="16px"]) { --zpf-footer: 16px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "8px")) { :root { --zpf-menus: 8px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="8px"]) { --zpf-menus: 8px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "9px")) { :root { --zpf-menus: 9px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="9px"]) { --zpf-menus: 9px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "10px")) { :root { --zpf-menus: 10px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="10px"]) { --zpf-menus: 10px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "11px")) { :root { --zpf-menus: 11px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="11px"]) { --zpf-menus: 11px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "12px")) { :root { --zpf-menus: 12px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="12px"]) { --zpf-menus: 12px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "13px")) { :root { --zpf-menus: 13px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="13px"]) { --zpf-menus: 13px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "14px")) { :root { --zpf-menus: 14px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="14px"]) { --zpf-menus: 14px; }
+  @media (-moz-pref("mod.zenpixel.size.menus", "16px")) { :root { --zpf-menus: 16px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-menus="16px"]) { --zpf-menus: 16px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "8px")) { :root { --zpf-address: 8px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="8px"]) { --zpf-address: 8px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "9px")) { :root { --zpf-address: 9px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="9px"]) { --zpf-address: 9px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "10px")) { :root { --zpf-address: 10px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="10px"]) { --zpf-address: 10px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "11px")) { :root { --zpf-address: 11px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="11px"]) { --zpf-address: 11px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "12px")) { :root { --zpf-address: 12px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="12px"]) { --zpf-address: 12px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "13px")) { :root { --zpf-address: 13px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="13px"]) { --zpf-address: 13px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "14px")) { :root { --zpf-address: 14px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="14px"]) { --zpf-address: 14px; }
+  @media (-moz-pref("mod.zenpixel.size.address", "16px")) { :root { --zpf-address: 16px; } }
+  :root:has(#theme-Zen-Pixel-Font-Control[mod-zenpixel-size-address="16px"]) { --zpf-address: 16px; }
+}

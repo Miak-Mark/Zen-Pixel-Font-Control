@@ -1,0 +1,15 @@
+Zen Pixel Font Control v1.0.0 — validação local
+
+PASS — Python: análise sintática do instalador.
+PASS — JSON: seis preferências, oito tamanhos por preferência, defaults válidos,
+       correspondência das opções com regras CSS.
+PASS — CSS: análise estrutural de regras e declarações com tinycss2.
+PASS — perfil fictício, executando como usuário não privilegiado: simulação,
+       instalação, modo alternativo, reinstalação e desinstalação.
+PASS — conteúdo CSS preexistente e entradas de outros mods preservados no teste.
+PASS — backups criados para as quatro operações efetivas.
+
+NÃO TESTADO — execução/renderização em Zen Browser real, precedência final de
+CSS, comportamento das preferências no painel do Zen e compatibilidade com a
+versão específica instalada. Análise sintática não garante suporte a cada
+seletor ou consulta proprietária do Gecko. Verificação visual ainda necessária.

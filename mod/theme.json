@@ -1,0 +1,14 @@
+{
+  "id": "local-zen-pixel-font-control",
+  "name": "Zen Pixel Font Control",
+  "description": "Tamanhos de fonte independentes para a interface do Zen (local).",
+  "author": "Local - baseado na ideia de joadr",
+  "version": "1.0.0",
+  "style": "local",
+  "readme": "local",
+  "preferences": "local",
+  "enabled": true,
+  "tags": [],
+  "createdAt": "2026-12-13",
+  "updatedAt": "2026-12-13"
+}

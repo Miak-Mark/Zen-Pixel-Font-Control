@@ -1,0 +1,41 @@
+/* Zen Pixel Font Control 1.0.0 — local, unofficial.
+ * Inspired by Customize Font Size (joadr), Zen Mods registry.
+ * Defaults also work without the Zen preference bridge (userChrome mode).
+ * Only browser chrome; no rules for ordinary websites.
+ */
+@-moz-document url("chrome://browser/content/browser.xhtml") {
+  :root {
+    --zpf-tabs: 11px;
+    --zpf-workspace: 11px;
+    --zpf-find: 11px;
+    --zpf-footer: 11px;
+    --zpf-menus: 11px;
+    --zpf-address: 11px;
+  }
+  /* Direct selectors avoid relying only on inherited tab strip sizing. */
+  #main-window { font-size: var(--zpf-menus, 11px) !important; }
+  #tabbrowser-tabs, #tabbrowser-tabs .tab-label,
+  #tabbrowser-tabs .tab-text, #tabbrowser-tabs .tab-secondary-label {
+    font-size: var(--zpf-tabs, 11px) !important;
+  }
+  #zen-current-workspace-indicator-name {
+    font-size: var(--zpf-workspace, 11px) !important;
+  }
+  .findbar-container, .findbar-container input, .findbar-container label,
+  .findbar-container button, .findbar-textbox {
+    font-size: var(--zpf-find, 11px) !important;
+  }
+  .zen-workspace-icon {
+    font-size: var(--zpf-footer, 11px) !important;
+  }
+  menupopup, menu, menuitem, menulist, toolbarbutton, tooltip,
+  panelview, .panel-subview-body, .subviewbutton, .toolbarbutton-text,
+  .menu-text, .menu-iconic-text, .panel-header, #PersonalToolbar,
+  #sidebar-header {
+    font-size: var(--zpf-menus, 11px) !important;
+  }
+  #urlbar, #urlbar-input, #searchbar, .urlbarView,
+  .urlbarView-title, .urlbarView-url, .urlbarView-action {
+    font-size: var(--zpf-address, 11px) !important;
+  }
+}

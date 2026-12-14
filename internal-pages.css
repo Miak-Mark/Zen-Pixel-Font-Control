@@ -1,0 +1,24 @@
+/* BEGIN ZEN PIXEL FONT CONTROL — managed block */
+/* Only explicit internal pages. ChatGPT and other web pages are unaffected. */
+@-moz-document url-prefix("about:preferences"), url-prefix("about:config"), url-prefix("about:addons") {
+  :root {
+    /* Adjust these two values if desired, then reopen the page. */
+    --zpf-internal-size: 11px;
+    --zpf-internal-heading: 15px;
+    --font-size-root: var(--zpf-internal-size) !important;
+    font-size: var(--zpf-internal-size) !important;
+  }
+  body, #preferences-body, .main-content, #categories,
+  .category-name, label, description, .description, .text-link,
+  button, input, select, textarea, menulist, menuitem, checkbox,
+  radio, .checkbox-label, .radio-label, .menulist-label,
+  moz-button, moz-input-text, moz-select, moz-toggle, moz-checkbox,
+  moz-radio-group, moz-box-item, moz-card, moz-fieldset {
+    font-size: var(--zpf-internal-size) !important;
+  }
+  h1, h2, .header-name, .pane-title, .category-header {
+    font-size: var(--zpf-internal-heading) !important;
+  }
+  h3 { font-size: calc(var(--zpf-internal-size) + 2px) !important; }
+}
+/* END ZEN PIXEL FONT CONTROL — managed block */
