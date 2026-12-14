@@ -4,7 +4,7 @@
 
 *Make the browser interface fit your font — not the other way around.*
 
-![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-8b92c8) ![Experimental](https://img.shields.io/badge/status-experimental-e5b567) ![Linux](https://img.shields.io/badge/target-Linux-4c9a83)
+![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-8b92c8) ![Locally validated](https://img.shields.io/badge/status-locally%20validated-4c9a83) ![Linux](https://img.shields.io/badge/target-Linux-4c9a83)
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
@@ -12,7 +12,7 @@
 
 > **Standalone by design.** Zen Pixel Font Control does **not** require Customize Font Size, any other Zen Mod, or the Pixel Code font. If you already have Customize Font Size installed, disable or remove it to prevent conflicting CSS rules. If you do not have it, skip that step entirely.
 >
-> **Experimental release:** the installer and files have been tested locally, but rendering in a real Zen Browser installation has not yet been validated. This is an unofficial project, not an official Zen update or marketplace release.
+> **Locally validated (v1.0.0):** installation, the six dropdown controls and font resizing were confirmed by a tester on Debian 13 / KDE Plasma. This is an unofficial local distribution, not an official marketplace release. Compatibility with other environments remains unverified.
 
 ## 📖 Contents
 
@@ -192,7 +192,9 @@ If an operation fails, close Zen and inspect the indicated backup before restori
 
 The original package records successful Python, JSON and CSS structural checks and installation, fallback, reinstallation and removal tests using a mock profile. See [VALIDACAO.txt](VALIDACAO.txt).
 
-**Not yet verified:** actual rendering, CSS precedence, Zen preference bridge behavior and compatibility with specific browser versions. Static CSS checks do not establish Gecko selector or media-query compatibility. Report the Zen version, OS and installation mode when describing a problem; avoid posting private profile files or personal screenshots.
+**Real-browser validation — 2026-12-13 (local date):** a tester on Debian 13 / KDE Plasma confirmed successful installation, recognition in Zen Mods, reduced internal-page text, and fully functional size adjustments after testing and restarting Zen. This is a user-reported result supported by a screenshot of the installed mod; the exact browser version and per-control measurements were not recorded.
+
+**Remaining scope:** cross-version and cross-platform compatibility, independent replication, and marketplace-only installation. The separate internal-page CSS still requires local installation. Static CSS checks do not establish universal Gecko selector or media-query compatibility. Report the Zen version, OS and installation mode when describing a problem; avoid posting private profile files or personal screenshots.
 
 ## Credits and references
 

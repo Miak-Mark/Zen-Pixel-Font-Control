@@ -4,7 +4,7 @@
 
 *Faça a interface se adaptar à sua fonte — e não o contrário.*
 
-![Versão 1.0.0](https://img.shields.io/badge/versão-1.0.0-8b92c8) ![Experimental](https://img.shields.io/badge/status-experimental-e5b567) ![Linux](https://img.shields.io/badge/alvo-Linux-4c9a83)
+![Versão 1.0.0](https://img.shields.io/badge/versão-1.0.0-8b92c8) ![Validado localmente](https://img.shields.io/badge/status-validado%20localmente-4c9a83) ![Linux](https://img.shields.io/badge/alvo-Linux-4c9a83)
 
 [English](README.md) · **Português (Brasil)**
 
@@ -12,7 +12,7 @@
 
 > **Totalmente independente.** Não precisa do Customize Font Size, de outros Zen Mods ou da fonte Pixel Code. Se o mod original estiver instalado, desative-o ou remova-o apenas para evitar conflitos de CSS. Se não estiver instalado, ignore essa etapa.
 >
-> **Versão experimental:** o pacote passou por verificações locais e testes em perfil fictício. A renderização no Zen real ainda precisa ser validada. Projeto não oficial, não publicado no catálogo.
+> **Versão 1.0.0 validada localmente:** instalação, controles de tamanho e redução das fontes confirmados por um usuário no Debian 13 / KDE Plasma. Projeto não oficial, ainda não publicado no catálogo. A compatibilidade com outros ambientes permanece não verificada.
 
 ## 📖 Visão geral
 
@@ -124,7 +124,11 @@ O original tem quatro seletores, três rótulos repetidos e usa `--cfs-icon-size
 
 ## Validação e limites
 
-Testes estáticos e de instalação em perfil fictício (consulte [VALIDACAO.txt](VALIDACAO.txt)). O pacote é experimental: não foi possível executar o Zen real na mesma versão e ambiente do usuário. Não é possível garantir que todos os seletores sejam válidos nessa versão; a validação visual final deve ser feita após instalar. O modo alternativo reduz a dependência do carregador de mods.
+Testes estáticos e de instalação em perfil fictício (consulte [VALIDACAO.txt](VALIDACAO.txt)).
+
+**Validação em navegador real — 13/12/2026 (data local):** um usuário no Debian 13 / KDE Plasma confirmou instalação, reconhecimento no Zen Mods, diminuição do texto das páginas internas e funcionamento dos ajustes de tamanho após testar e reiniciar o Zen. O resultado foi relatado pelo usuário, com captura de tela da interface do mod; a versão exata do navegador e medições individuais não foram registradas.
+
+**Limites:** ainda não foram validados outros sistemas, versões do Zen, reprodução independente ou instalação exclusivamente pelo catálogo. O CSS separado de páginas internas continua exigindo instalação local. O modo alternativo reduz a dependência do carregador de mods.
 
 ---
 
