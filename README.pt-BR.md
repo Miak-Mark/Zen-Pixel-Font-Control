@@ -132,9 +132,24 @@ O original tem quatro seletores, três rótulos repetidos e usa `--cfs-icon-size
 
 ## Validação e limites
 
-Testes estáticos e de instalação em perfil fictício (consulte [VALIDACAO.txt](VALIDACAO.txt)).
+### Testes de desenvolvimento
 
-**Validação em navegador real — 13/12/2026 (data local):** um usuário no Debian 13 / KDE Plasma confirmou instalação, reconhecimento no Zen Mods, diminuição do texto das páginas internas e funcionamento dos ajustes de tamanho após testar e reiniciar o Zen. O resultado foi relatado pelo usuário, com captura de tela da interface do mod; a versão exata do navegador e medições individuais não foram registradas.
+Resultados registrados durante o desenvolvimento da v1.0.0:
+
+| Verificação | Resultado registrado |
+| --- | --- |
+| Sintaxe do instalador Python | Aprovada |
+| Preferências JSON | Seis controles, oito tamanhos cada; valores padrão válidos e regras CSS correspondentes |
+| Estrutura do CSS | Regras e declarações verificadas com tinycss2 |
+| Perfil fictício, usuário sem privilégios administrativos | Simulação, instalação, modo alternativo, reinstalação e desinstalação aprovados |
+| Preservação das configurações existentes | Regras CSS e entradas de outros mods preservadas no teste |
+| Criação de backups | Backups criados nas quatro operações efetivas |
+
+Esses são resultados de testes de desenvolvimento, não uma certificação independente de compatibilidade.
+
+### Teste em navegador real
+
+**Validação em navegador real — 13/12/2026 (data local):** um usuário no Debian 13 / KDE Plasma confirmou instalação, reconhecimento no Zen Mods, diminuição do texto das páginas internas e funcionamento dos ajustes de tamanho após testar e reiniciar o Zen. O resultado foi relatado pelo usuário e ilustrado pela captura recortada na seção Demonstração; a versão exata do navegador e medições individuais não foram registradas.
 
 **Limites:** ainda não foram validados outros sistemas, versões do Zen, reprodução independente ou instalação exclusivamente pelo catálogo. O CSS separado de páginas internas continua exigindo instalação local. O modo alternativo reduz a dependência do carregador de mods.
 

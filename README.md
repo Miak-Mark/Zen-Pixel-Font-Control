@@ -185,7 +185,8 @@ If an operation fails, close Zen and inspect the indicated backup before restori
 ├── README.md             # English guide
 ├── README.pt-BR.md       # Brazilian Portuguese guide
 ├── LICENSE.txt           # License and upstream notice
-├── VALIDACAO.txt         # Local validation record
+├── assets/
+│   └── zen-mod-demo.png  # Actual configuration preview
 ├── manage.py             # Dry-run / apply installer
 ├── fallback-chrome.css   # Direct UI customization
 ├── internal-pages.css    # Scoped internal-page styles
@@ -198,9 +199,24 @@ If an operation fails, close Zen and inspect the indicated backup before restori
 
 ## Validation
 
-The original package records successful Python, JSON and CSS structural checks and installation, fallback, reinstallation and removal tests using a mock profile. See [VALIDACAO.txt](VALIDACAO.txt).
+### Development checks
 
-**Real-browser validation — 2026-12-13 (local date):** a tester on Debian 13 / KDE Plasma confirmed successful installation, recognition in Zen Mods, reduced internal-page text, and fully functional size adjustments after testing and restarting Zen. This is a user-reported result supported by a screenshot of the installed mod; the exact browser version and per-control measurements were not recorded.
+The following results were recorded during development of v1.0.0:
+
+| Check | Recorded result |
+| --- | --- |
+| Python installer syntax | Passed |
+| JSON preferences | Six controls, eight sizes each; valid defaults and matching CSS rules |
+| CSS structure | Rules and declarations checked with tinycss2 |
+| Mock profile, non-root user | Dry run, installation, fallback, reinstallation and removal passed |
+| Preservation of existing configuration | Unrelated CSS and mod entries preserved in the test |
+| Backup creation | Backups created for all four applied operations |
+
+These are development test results, not an independent certification of browser compatibility.
+
+### Real-browser testing
+
+**Real-browser validation — 2026-12-13 (local date):** a tester on Debian 13 / KDE Plasma confirmed successful installation, recognition in Zen Mods, reduced internal-page text, and fully functional size adjustments after testing and restarting Zen. This is a user-reported result supported by the cropped configuration screenshot in the preview above; the exact browser version and per-control measurements were not recorded.
 
 **Remaining scope:** cross-version and cross-platform compatibility, independent replication, and marketplace-only installation. The separate internal-page CSS still requires local installation. Static CSS checks do not establish universal Gecko selector or media-query compatibility. Report the Zen version, OS and installation mode when describing a problem; avoid posting private profile files or personal screenshots.
 
