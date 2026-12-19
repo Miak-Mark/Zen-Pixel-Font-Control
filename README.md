@@ -4,7 +4,7 @@
 
 *Make the browser interface fit your font — not the other way around.*
 
-![Version | 1.0.0](https://img.shields.io/badge/Version-1.0.0-8b92c8) ![Status | Locally Validated](https://img.shields.io/badge/Status-Locally%20Validated-4c9a83) ![Target | Linux](https://img.shields.io/badge/Target-Linux-4c9a83)
+![Version | 1.0.0](https://img.shields.io/badge/Version-1.0.0-8b92c8) ![Status | Locally Validated](https://img.shields.io/badge/Status-Locally%20Validated-4c9a83) ![Target | Linux](https://img.shields.io/badge/Target-Linux-4c9a83) ![Windows | Beta](https://img.shields.io/badge/Windows-Beta-8b92c8)
 
 **English** · [Português (Brasil)](README.pt-BR.md)
 
@@ -13,6 +13,14 @@
 > **Standalone by Design.** Zen Pixel Font Control does **not** require Customize Font Size, any other Zen Mod, or the Pixel Code font. If you already have Customize Font Size installed, disable or remove it to prevent conflicting CSS rules. If you do not have it, skip that step entirely.
 >
 > **Locally Validated (v1.0.0):** installation, the six dropdown controls and font resizing were confirmed by a tester on Debian 13 / KDE Plasma. This is an unofficial local distribution, not an official marketplace release. Compatibility with other environments remains unverified.
+
+## Windows 10/11 installer (beta)
+
+[Download the Windows ZIP](Zen-Pixel-Font-Control-Windows-beta.zip) and extract the entire archive. In Zen, open **about:support**, find **Profile Folder**, and copy the folder path that contains **prefs.js**. Close Zen fully, then double-click **Setup-Windows.cmd**. Choose **Install**, **CSS fallback** (without the Zen Mods controls), or **Uninstall**, paste the profile path, and review the action before confirming. Enable **toolkit.legacyUserProfileCustomizations.stylesheets** in **about:config** if needed for the CSS customizations to load.
+
+The installer needs no administrator privileges, Python, or internet access. It makes a **zpf-backup-…** folder inside the selected profile before editing. If script execution is blocked, leave your security policy unchanged. The PowerShell lifecycle was tested on a disposable profile under PowerShell 7 on Linux; the Windows launcher, Windows PowerShell 5.1, and in-browser visuals have not been validated on a native Windows system.
+
+For a **manual Windows fallback**, enable the stylesheet preference above, close Zen, and back up the existing CSS files. Append the contents of `fallback-chrome.css` to `<profile>/chrome/userChrome.css` and `internal-pages.css` to `<profile>/chrome/userContent.css`, creating the missing files if necessary. Do not overwrite existing rules or use the panel installation at the same time. This does not add the Zen Mods controls.
 
 ## 🖼️ Preview
 

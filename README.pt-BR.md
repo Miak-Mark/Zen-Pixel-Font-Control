@@ -4,7 +4,7 @@
 
 *Faça a interface se adaptar à sua fonte — e não o contrário.*
 
-![Versão | 1.0.0](https://img.shields.io/badge/Vers%C3%A3o-1.0.0-8b92c8) ![Status | Validado Localmente](https://img.shields.io/badge/Status-Validado%20Localmente-4c9a83) ![Alvo | Linux](https://img.shields.io/badge/Alvo-Linux-4c9a83)
+![Versão | 1.0.0](https://img.shields.io/badge/Vers%C3%A3o-1.0.0-8b92c8) ![Status | Validado Localmente](https://img.shields.io/badge/Status-Validado%20Localmente-4c9a83) ![Alvo | Linux](https://img.shields.io/badge/Alvo-Linux-4c9a83) ![Windows | Beta](https://img.shields.io/badge/Windows-Beta-8b92c8)
 
 [English](README.md) · **Português (Brasil)**
 
@@ -13,6 +13,14 @@
 > **Totalmente Independente.** Não precisa do Customize Font Size, de outros Zen Mods ou da fonte Pixel Code. Se o mod original estiver instalado, desative-o ou remova-o apenas para evitar conflitos de CSS. Se não estiver instalado, ignore essa etapa.
 >
 > **Versão 1.0.0 Validada Localmente:** instalação, controles de tamanho e redução das fontes confirmados por um usuário no Debian 13 / KDE Plasma. Projeto não oficial, ainda não publicado no catálogo. A compatibilidade com outros ambientes permanece não verificada.
+
+## Instalador para Windows 10/11 (beta)
+
+[Baixe o ZIP para Windows](Zen-Pixel-Font-Control-Windows-beta.zip) e extraia todo o conteúdo. No Zen, abra **about:support**, localize **Pasta do perfil** e copie o caminho da pasta que contém **prefs.js**. Feche o Zen por completo e dê dois cliques em **Setup-Windows.cmd**. Escolha **Instalar**, **Alternativa CSS** (sem os controles de Zen Mods) ou **Desinstalar**, cole o caminho e confira a operação antes de confirmar. Se necessário, ative **toolkit.legacyUserProfileCustomizations.stylesheets** em **about:config** para carregar as personalizações CSS.
+
+O instalador não precisa de administrador, Python nem internet. Antes de editar, cria uma pasta **zpf-backup-…** dentro do perfil selecionado. Se a execução de scripts estiver bloqueada, não mude a política de segurança. O ciclo do script foi testado em um perfil descartável com PowerShell 7 no Linux; ainda não foram validados no Windows nativo o atalho, o Windows PowerShell 5.1 e a aparência no navegador.
+
+Como **alternativa manual no Windows**, ative a preferência de CSS acima, feche o Zen e faça uma cópia dos arquivos CSS existentes. Acrescente o conteúdo de `fallback-chrome.css` a `<perfil>/chrome/userChrome.css` e o de `internal-pages.css` a `<perfil>/chrome/userContent.css`, criando os arquivos que faltarem. Não sobrescreva suas regras nem use essa alternativa junto com a instalação pelo painel. Esse modo não adiciona os controles ao Zen Mods.
 
 ## 🖼️ Demonstração
 
